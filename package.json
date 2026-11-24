@@ -1,0 +1,17 @@
+{
+  "name": "chris-shih",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev.mjs",
+    "publish": "node build.mjs && wrangler pages deploy dist --project-name chris-shih --branch main"
+  },
+  "dependencies": {
+    "marked": "^15.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.114.0"
+  }
+}
